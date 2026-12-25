@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Not Above Threshold,Not Above Threshold,PASS,TC01_normal_input.png
+T02,Missing or empty input,INVALID INPUT,INVALID INPUT,PASS,TC02_missing_input.png
+T03,Constraint violation,INVALID SENSOR,INVALID SENSOR,PASS,TC03_invalid_sensor.png
